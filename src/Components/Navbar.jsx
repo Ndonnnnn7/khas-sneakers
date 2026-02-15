@@ -54,9 +54,9 @@ const Navbar = () => {
           transition={{ duration: 0.8, type: "spring" }}
           className={`
             relative flex items-center justify-between 
-            bg-[#f5eee0] backdrop-blur-sm
-            border-[3px] border-[#1a1a1a]
-            shadow-[6px_6px_0px_0px_rgba(26,26,26,0.3)]
+            bg-[#fff6ed] backdrop-blur-sm
+            border-[3px] border-[#1e1e1e]
+            shadow-[6px_6px_0px_0px_rgba(30,30,30,0.3)]
             rounded-none
             transition-all duration-500 ease-in-out
             pointer-events-auto
@@ -65,38 +65,34 @@ const Navbar = () => {
         >
           {/* Paper texture overlay */}
           <div
-            className="absolute inset-0 opacity-[0.08] pointer-events-none"
+            className="absolute inset-0 opacity-[0.08] pointer-events-none mix-blend-multiply"
             style={{
               backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' /%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23paper)'/%3E%3C/svg%3E")`,
             }}
           />
 
           {/* Corner accents */}
-          <div className="absolute top-2 left-2 w-3 h-3 border-l-[2px] border-t-[2px] border-[#d4864a] opacity-40"></div>
-          <div className="absolute bottom-2 right-2 w-3 h-3 border-r-[2px] border-b-[2px] border-[#d4864a] opacity-40"></div>
+          <div className="absolute top-2 left-2 w-3 h-3 border-l-[2px] border-t-[2px] border-[#ffa437] opacity-60"></div>
+          <div className="absolute bottom-2 right-2 w-3 h-3 border-r-[2px] border-b-[2px] border-[#ffa437] opacity-60"></div>
 
-          {/* LOGO - Stamp Style */}
+          {/* === LOGO IMAGE & TEXT === */}
           <button
             onClick={() => scrollToSection("home")}
-            className="relative flex items-center gap-3 group z-10"
+            className="relative flex items-center gap-3 z-10 hover:scale-105 transition-transform duration-300 group"
           >
-            {/* Stamp circle */}
-            <div className="relative w-10 h-10 border-[2px] border-[#1a1a1a] rounded-full flex items-center justify-center bg-[#d4864a] group-hover:bg-[#1a1a1a] transition-colors duration-300">
-              <div className="absolute inset-[3px] border border-[#1a1a1a]/20 rounded-full"></div>
-              <span
-                className="text-lg font-black text-[#1a1a1a] group-hover:text-[#d4864a] transition-colors duration-300"
-                style={{ fontFamily: "'Anton', sans-serif" }}
-              >
-                K
-              </span>
-            </div>
-
+            {/* GANTI "/logo.png" SESUAI DENGAN NAMA FILE LOGO ANDA DI FOLDER PUBLIC */}
+            <img
+              src="/Logo.png"
+              alt="Khas Sneakers Logo"
+              className="h-10 md:h-12 w-auto object-contain"
+            />
+            {/* Teks "KHAS." */}
             <span
-              className="text-2xl md:text-3xl font-black tracking-tighter text-[#1a1a1a] group-hover:text-[#d4864a] transition-colors duration-300"
+              className="text-2xl md:text-3xl font-black tracking-tighter text-[#1e1e1e] group-hover:text-[#ffa437] transition-colors duration-300"
               style={{ fontFamily: "'Anton', sans-serif" }}
             >
               KHAS
-              <span className="text-[#d4864a] group-hover:text-[#1a1a1a]">
+              <span className="text-[#ffa437] group-hover:text-[#1e1e1e]">
                 .
               </span>
             </span>
@@ -113,13 +109,13 @@ const Navbar = () => {
                 onClick={() => scrollToSection(item.targetId)}
                 className="relative group py-2 px-1"
               >
-                <span className="text-xs font-bold tracking-[0.2em] uppercase text-[#3a3a3a] group-hover:text-[#1a1a1a] transition-colors duration-300">
+                <span className="text-xs font-bold tracking-[0.2em] uppercase text-[#1e1e1e]/80 group-hover:text-[#1e1e1e] transition-colors duration-300">
                   {item.name}
                 </span>
 
                 {/* Rough underline */}
                 <span
-                  className="absolute bottom-0 left-0 w-0 h-[3px] bg-[#d4864a] transition-all duration-300 group-hover:w-full"
+                  className="absolute bottom-0 left-0 w-0 h-[3px] bg-[#ffa437] transition-all duration-300 group-hover:w-full"
                   style={{
                     clipPath:
                       "polygon(0 50%, 10% 20%, 30% 70%, 50% 40%, 70% 60%, 90% 30%, 100% 50%)",
@@ -128,7 +124,7 @@ const Navbar = () => {
 
                 {/* Number badge */}
                 <span
-                  className="absolute -top-2 -right-2 w-4 h-4 bg-[#1a1a1a] text-[#d4864a] text-[8px] font-bold rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                  className="absolute -top-2 -right-2 w-4 h-4 bg-[#1e1e1e] text-[#ffa437] text-[8px] font-bold rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
                   {String(index + 1).padStart(2, "0")}
@@ -141,7 +137,7 @@ const Navbar = () => {
           <div className="hidden md:flex items-center gap-4 z-10">
             <button
               onClick={() => scrollToSection("collection")}
-              className="bg-[#1a1a1a] text-[#e8dcc8] px-6 py-3 rounded-none font-bold text-xs uppercase tracking-wider hover:bg-[#d4864a] hover:text-[#1a1a1a] transition-all duration-300 flex items-center gap-2 shadow-[4px_4px_0px_0px_rgba(212,134,74,0.5)] hover:shadow-[6px_6px_0px_0px_rgba(212,134,74,0.7)] hover:-translate-y-0.5 border-[2px] border-[#1a1a1a]"
+              className="bg-[#1e1e1e] text-[#fff6ed] px-6 py-3 rounded-none font-bold text-xs uppercase tracking-wider hover:bg-[#ffa437] hover:text-[#1e1e1e] transition-all duration-300 flex items-center gap-2 shadow-[4px_4px_0px_0px_rgba(255,164,55,0.5)] hover:shadow-[6px_6px_0px_0px_rgba(255,164,55,0.7)] hover:-translate-y-0.5 border-[2px] border-[#1e1e1e]"
               style={{ fontFamily: "'Courier Prime', monospace" }}
             >
               Belanja <FiArrowRight strokeWidth={3} />
@@ -151,17 +147,17 @@ const Navbar = () => {
           {/* MOBILE MENU TOGGLE - Brutalist */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 bg-[#d4864a] border-[2px] border-[#1a1a1a] rounded-none shadow-[3px_3px_0px_0px_rgba(26,26,26,0.3)] hover:shadow-[4px_4px_0px_0px_rgba(26,26,26,0.4)] hover:-translate-y-0.5 transition-all duration-300 z-10"
+            className="md:hidden p-2 bg-[#ffa437] border-[2px] border-[#1e1e1e] rounded-none shadow-[3px_3px_0px_0px_rgba(30,30,30,0.3)] hover:shadow-[4px_4px_0px_0px_rgba(30,30,30,0.4)] hover:-translate-y-0.5 transition-all duration-300 z-10"
           >
             {isOpen ? (
-              <FiX size={20} className="text-[#1a1a1a]" strokeWidth={3} />
+              <FiX size={20} className="text-[#1e1e1e]" strokeWidth={3} />
             ) : (
-              <FiMenu size={20} className="text-[#1a1a1a]" strokeWidth={3} />
+              <FiMenu size={20} className="text-[#1e1e1e]" strokeWidth={3} />
             )}
           </button>
 
           {/* Distressed corner */}
-          <div className="absolute bottom-2 left-2 w-4 h-4 bg-[#d4864a] opacity-20"></div>
+          <div className="absolute bottom-2 left-2 w-4 h-4 bg-[#ffa437] opacity-20"></div>
         </motion.div>
       </nav>
 
@@ -173,7 +169,7 @@ const Navbar = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-[90] flex items-center justify-center bg-[#0a0a0a] md:hidden overflow-hidden"
+            className="fixed inset-0 z-[90] flex items-center justify-center bg-[#111111] md:hidden overflow-hidden"
           >
             {/* Background texture */}
             <div
@@ -184,8 +180,8 @@ const Navbar = () => {
             />
 
             {/* Decorative elements */}
-            <div className="absolute top-10 right-10 w-32 h-32 border-[2px] border-[#d4864a]/20 rounded-full"></div>
-            <div className="absolute bottom-20 left-10 w-40 h-40 border-[2px] border-[#d4864a]/20 transform rotate-45"></div>
+            <div className="absolute top-10 right-10 w-32 h-32 border-[2px] border-[#ffa437]/20 rounded-full"></div>
+            <div className="absolute bottom-20 left-10 w-40 h-40 border-[2px] border-[#ffa437]/20 transform rotate-45"></div>
 
             <motion.div
               initial={{ scale: 0.9, opacity: 0 }}
@@ -206,7 +202,7 @@ const Navbar = () => {
                 >
                   {/* Number badge */}
                   <span
-                    className="absolute -left-12 top-1/2 -translate-y-1/2 text-5xl font-black text-[#d4864a] opacity-10 group-hover:opacity-20 transition-opacity"
+                    className="absolute -left-12 top-1/2 -translate-y-1/2 text-5xl font-black text-[#ffa437] opacity-10 group-hover:opacity-20 transition-opacity"
                     style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                   >
                     {String(index + 1).padStart(2, "0")}
@@ -215,7 +211,7 @@ const Navbar = () => {
                   <div className="relative">
                     {/* Shadow layer */}
                     <span
-                      className="absolute text-5xl font-black text-[#d4864a] opacity-10 translate-x-2 translate-y-2 uppercase tracking-tighter"
+                      className="absolute text-5xl font-black text-[#ffa437] opacity-10 translate-x-2 translate-y-2 uppercase tracking-tighter"
                       style={{ fontFamily: "'Anton', sans-serif" }}
                     >
                       {item.name}
@@ -223,10 +219,10 @@ const Navbar = () => {
 
                     {/* Main text */}
                     <span
-                      className="relative text-5xl font-black text-[#e8dcc8] group-hover:text-[#d4864a] uppercase tracking-tighter transition-all duration-300 inline-block group-hover:translate-x-2"
+                      className="relative text-5xl font-black text-[#fff6ed] group-hover:text-[#ffa437] uppercase tracking-tighter transition-all duration-300 inline-block group-hover:translate-x-2"
                       style={{
                         fontFamily: "'Anton', sans-serif",
-                        textShadow: "3px 3px 0px rgba(212,134,74,0.2)",
+                        textShadow: "3px 3px 0px rgba(255,164,55,0.2)",
                       }}
                     >
                       {item.name}
@@ -237,7 +233,7 @@ const Navbar = () => {
                   <motion.div
                     initial={{ scaleX: 0 }}
                     whileHover={{ scaleX: 1 }}
-                    className="h-[4px] bg-[#d4864a] mt-2 origin-left"
+                    className="h-[4px] bg-[#ffa437] mt-2 origin-left"
                     style={{
                       clipPath:
                         "polygon(0 50%, 10% 20%, 20% 70%, 30% 40%, 40% 60%, 50% 30%, 60% 70%, 70% 40%, 80% 60%, 90% 30%, 100% 50%)",
@@ -252,7 +248,7 @@ const Navbar = () => {
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ delay: 0.5 }}
                 onClick={() => scrollToSection("collection")}
-                className="mt-8 bg-[#d4864a] text-[#1a1a1a] w-full max-w-xs py-5 rounded-none font-black text-lg uppercase tracking-widest shadow-[6px_6px_0px_0px_rgba(212,134,74,0.3)] hover:shadow-[8px_8px_0px_0px_rgba(212,134,74,0.4)] hover:-translate-y-1 transition-all duration-300 flex justify-center items-center gap-3 border-[3px] border-[#1a1a1a] relative overflow-hidden"
+                className="mt-8 bg-[#ffa437] text-[#1e1e1e] w-full max-w-xs py-5 rounded-none font-black text-lg uppercase tracking-widest shadow-[6px_6px_0px_0px_rgba(255,164,55,0.3)] hover:shadow-[8px_8px_0px_0px_rgba(255,164,55,0.4)] hover:-translate-y-1 transition-all duration-300 flex justify-center items-center gap-3 border-[3px] border-[#1e1e1e] relative overflow-hidden"
                 style={{ fontFamily: "'Bebas Neue', sans-serif" }}
               >
                 {/* Paper texture */}
@@ -266,7 +262,7 @@ const Navbar = () => {
                 <FiArrowRight strokeWidth={3} className="relative z-10" />
 
                 {/* Corner accent */}
-                <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-[#1a1a1a] opacity-40"></div>
+                <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-[#1e1e1e] opacity-40"></div>
               </motion.button>
 
               {/* Close hint */}
@@ -274,7 +270,7 @@ const Navbar = () => {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.7 }}
-                className="mt-4 text-xs uppercase tracking-[0.3em] text-[#d4864a]/50 font-bold"
+                className="mt-4 text-xs uppercase tracking-[0.3em] text-[#ffa437]/50 font-bold"
                 style={{ fontFamily: "'Courier Prime', monospace" }}
               >
                 Tap anywhere to close

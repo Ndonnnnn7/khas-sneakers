@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#0a0a0a] text-[#e8dcc8] pt-20 pb-8 mt-auto border-t-[4px] border-[#d4864a] relative overflow-hidden">
+    <footer className="bg-[#1e1e1e] text-[#fff6ed] pt-20 pb-8 mt-auto border-t-[4px] border-[#ffa437] relative overflow-hidden">
       {/* MATCHING FONTS */}
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Courier+Prime:wght@400;700&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap');
@@ -13,7 +13,7 @@ const Footer = () => {
       <div className="absolute inset-0 pointer-events-none z-0">
         {/* Newspaper texture */}
         <div
-          className="absolute inset-0 opacity-[0.03]"
+          className="absolute inset-0 opacity-[0.05]"
           style={{
             backgroundImage: `url("data:image/svg+xml,%3Csvg width='200' height='200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='5' /%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23paper)'/%3E%3C/svg%3E")`,
             backgroundSize: "200px 200px",
@@ -22,7 +22,7 @@ const Footer = () => {
 
         {/* Fine grain */}
         <div
-          className="absolute inset-0 opacity-[0.05] mix-blend-overlay"
+          className="absolute inset-0 opacity-[0.08] mix-blend-overlay"
           style={{
             backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 300 300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='3.5' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E")`,
             backgroundSize: "120px 120px",
@@ -30,34 +30,34 @@ const Footer = () => {
         />
 
         {/* Ink stains */}
-        <div className="absolute top-1/4 right-1/4 w-64 h-64 bg-[#d4864a] rounded-full blur-[120px] opacity-[0.03]"></div>
-        <div className="absolute bottom-1/3 left-1/3 w-80 h-80 bg-[#d4864a] rounded-full blur-[140px] opacity-[0.02]"></div>
+        <div className="absolute top-1/4 right-1/4 w-64 h-64 bg-[#ffa437] rounded-full blur-[120px] opacity-[0.05]"></div>
+        <div className="absolute bottom-1/3 left-1/3 w-80 h-80 bg-[#ffa437] rounded-full blur-[140px] opacity-[0.03]"></div>
 
         {/* Scratches */}
         <div
-          className="absolute inset-0 opacity-[0.02]"
+          className="absolute inset-0 opacity-[0.03]"
           style={{
             backgroundImage: `repeating-linear-gradient(
               90deg,
               transparent,
               transparent 2px,
-              rgba(255,255,255,0.03) 2px,
-              rgba(255,255,255,0.03) 3px
+              rgba(255,246,237,0.03) 2px,
+              rgba(255,246,237,0.03) 3px
             )`,
           }}
         />
       </div>
 
       {/* Decorative corner elements */}
-      <div className="absolute top-0 left-0 w-32 h-32 border-l-[3px] border-t-[3px] border-[#d4864a]/20"></div>
-      <div className="absolute bottom-0 right-0 w-32 h-32 border-r-[3px] border-b-[3px] border-[#d4864a]/20"></div>
+      <div className="absolute top-0 left-0 w-32 h-32 border-l-[3px] border-t-[3px] border-[#ffa437]/30"></div>
+      <div className="absolute bottom-0 right-0 w-32 h-32 border-r-[3px] border-b-[3px] border-[#ffa437]/30"></div>
 
       <div className="container mx-auto px-6 lg:px-12 relative z-10">
         {/* --- Top Section: Brand & Manifesto --- */}
         <div className="flex flex-col lg:flex-row justify-between items-start lg:items-start gap-12 mb-16 pb-12 relative">
           {/* Rough divider line */}
           <div
-            className="absolute bottom-0 left-0 right-0 h-[3px] bg-[#d4864a]/20"
+            className="absolute bottom-0 left-0 right-0 h-[3px] bg-[#ffa437]/30"
             style={{
               clipPath:
                 "polygon(0 50%, 2% 20%, 5% 70%, 8% 40%, 12% 60%, 15% 30%, 20% 70%, 25% 40%, 30% 60%, 35% 30%, 40% 70%, 45% 40%, 50% 60%, 55% 30%, 60% 70%, 65% 40%, 70% 60%, 75% 30%, 80% 70%, 85% 40%, 90% 60%, 95% 30%, 98% 70%, 100% 50%)",
@@ -65,37 +65,36 @@ const Footer = () => {
           />
 
           <div className="max-w-md">
-            {/* Brand with stamp */}
+            {/* Brand with Image Logo */}
             <div className="flex items-center gap-4 mb-6">
-              {/* Stamp badge */}
-              <div className="relative w-16 h-16 border-[3px] border-[#d4864a] flex items-center justify-center bg-[#1a1a1a]">
-                <div className="absolute inset-[4px] border-[2px] border-[#d4864a]/30"></div>
-                <span
-                  className="text-2xl font-black text-[#d4864a] relative z-10"
-                  style={{ fontFamily: "'Anton', sans-serif" }}
-                >
-                  K
-                </span>
-                {/* Distressed corner */}
-                <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-[#d4864a] opacity-40"></div>
+              
+              {/* === LOGO IMAGE === */}
+              {/* Pastikan '/logo.png' sesuai dengan nama file logo Anda di folder public */}
+              <div className="relative w-16 h-16 md:w-20 md:h-20 bg-[#fff6ed] rounded-full flex items-center justify-center p-2 border-[3px] border-[#ffa437] shadow-[4px_4px_0px_0px_#ffa437]">
+                <img 
+                  src="/Logo.png" 
+                  alt="Khas Sneakers Logo" 
+                  className="w-full h-full object-contain"
+                />
               </div>
 
+              {/* Teks KHAS.STUDIO tetap dipertahankan */}
               <h3
-                className="text-4xl md:text-5xl font-black text-[#e8dcc8] tracking-tighter"
+                className="text-4xl md:text-5xl font-black text-[#fff6ed] tracking-tighter"
                 style={{
                   fontFamily: "'Anton', sans-serif",
-                  textShadow: "3px 3px 0px rgba(212,134,74,0.2)",
+                  textShadow: "3px 3px 0px rgba(255,164,55,0.3)",
                 }}
               >
-                KHAS<span className="text-[#d4864a]">.</span>STUDIO
+                KHAS<span className="text-[#ffa437]">.</span>SNEAKERS
               </h3>
             </div>
 
             {/* Manifesto box */}
-            <div className="relative bg-[#1a1a1a] border-[3px] border-[#d4864a]/30 p-6 rounded-none">
+            <div className="relative bg-[#1e1e1e] border-[3px] border-[#ffa437]/40 p-6 rounded-none shadow-[6px_6px_0px_0px_rgba(255,164,55,0.1)]">
               {/* Paper texture */}
               <div
-                className="absolute inset-0 opacity-[0.05]"
+                className="absolute inset-0 opacity-[0.08]"
                 style={{
                   backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' /%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23paper)'/%3E%3C/svg%3E")`,
                 }}
@@ -103,12 +102,12 @@ const Footer = () => {
 
               {/* Accent bar */}
               <div
-                className="absolute left-0 top-6 bottom-6 w-[4px] bg-[#d4864a]"
+                className="absolute left-0 top-6 bottom-6 w-[4px] bg-[#ffa437]"
                 style={{ clipPath: "polygon(0 0, 100% 3%, 100% 97%, 0 100%)" }}
               />
 
               <p
-                className="text-sm md:text-base leading-relaxed text-[#e8dcc8]/80 pl-6 relative z-10"
+                className="text-sm md:text-base leading-relaxed text-[#fff6ed]/80 pl-6 relative z-10"
                 style={{ fontFamily: "'Merriweather', Georgia, serif" }}
               >
                 Mendefinisikan ulang langkah kaki lokal dengan desain autentik
@@ -117,16 +116,16 @@ const Footer = () => {
               </p>
 
               {/* Corner accent */}
-              <div className="absolute bottom-2 right-2 w-4 h-4 bg-[#d4864a] opacity-20"></div>
+              <div className="absolute bottom-2 right-2 w-4 h-4 bg-[#ffa437] opacity-30"></div>
             </div>
           </div>
 
           {/* Newsletter signup - Vintage ticket style */}
           <div className="lg:max-w-md w-full">
-            <div className="bg-[#d4864a] border-[3px] border-[#1a1a1a] p-8 rounded-none relative overflow-hidden shadow-[6px_6px_0px_0px_rgba(26,26,26,0.4)]">
+            <div className="bg-[#ffa437] border-[3px] border-[#1e1e1e] p-8 rounded-none relative overflow-hidden shadow-[6px_6px_0px_0px_rgba(255,246,237,0.2)]">
               {/* Paper texture */}
               <div
-                className="absolute inset-0 opacity-[0.1]"
+                className="absolute inset-0 opacity-[0.15]"
                 style={{
                   backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' /%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23paper)'/%3E%3C/svg%3E")`,
                 }}
@@ -137,19 +136,19 @@ const Footer = () => {
                 className="absolute left-0 top-0 bottom-0 w-[8px]"
                 style={{
                   background:
-                    "repeating-linear-gradient(0deg, #1a1a1a 0px, #1a1a1a 4px, transparent 4px, transparent 8px)",
+                    "repeating-linear-gradient(0deg, #1e1e1e 0px, #1e1e1e 4px, transparent 4px, transparent 8px)",
                 }}
               />
 
               <div className="relative z-10 pl-4">
                 <h4
-                  className="text-2xl font-black text-[#1a1a1a] mb-3 uppercase tracking-tight"
+                  className="text-2xl font-black text-[#1e1e1e] mb-3 uppercase tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
                   Join The Movement
                 </h4>
                 <p
-                  className="text-sm text-[#1a1a1a]/80 mb-6 font-bold uppercase tracking-wider"
+                  className="text-sm text-[#1e1e1e]/80 mb-6 font-bold uppercase tracking-wider"
                   style={{ fontFamily: "'Courier Prime', monospace" }}
                 >
                   Get exclusive drops & stories
@@ -159,12 +158,12 @@ const Footer = () => {
                   <input
                     type="email"
                     placeholder="your@email.com"
-                    className="flex-1 px-4 py-3 bg-[#1a1a1a] text-[#e8dcc8] border-[2px] border-[#1a1a1a] rounded-none text-sm font-bold placeholder:text-[#e8dcc8]/40 focus:outline-none focus:border-[#e8dcc8]"
+                    className="flex-1 px-4 py-3 bg-[#1e1e1e] text-[#fff6ed] border-[2px] border-[#1e1e1e] rounded-none text-sm font-bold placeholder:text-[#fff6ed]/40 focus:outline-none focus:border-[#fff6ed]"
                     style={{ fontFamily: "'Courier Prime', monospace" }}
                   />
                   <button
                     type="submit"
-                    className="px-6 py-3 bg-[#1a1a1a] text-[#d4864a] border-[2px] border-[#1a1a1a] rounded-none font-black uppercase text-sm hover:bg-[#e8dcc8] hover:text-[#1a1a1a] transition-all duration-300 shadow-[3px_3px_0px_0px_rgba(26,26,26,0.4)]"
+                    className="px-6 py-3 bg-[#1e1e1e] text-[#ffa437] border-[2px] border-[#1e1e1e] rounded-none font-black uppercase text-sm hover:bg-[#fff6ed] hover:text-[#1e1e1e] transition-all duration-300 shadow-[3px_3px_0px_0px_rgba(255,246,237,0.3)]"
                     style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                   >
                     Subscribe
@@ -173,8 +172,8 @@ const Footer = () => {
               </div>
 
               {/* Corner stamp */}
-              <div className="absolute top-3 right-3 w-12 h-12 border-[2px] border-[#1a1a1a]/30 rounded-full transform rotate-12 flex items-center justify-center">
-                <span className="text-xs font-black text-[#1a1a1a]/50">
+              <div className="absolute top-3 right-3 w-12 h-12 border-[2px] border-[#1e1e1e]/30 rounded-full transform rotate-12 flex items-center justify-center">
+                <span className="text-xs font-black text-[#1e1e1e]/60">
                   EST
                 </span>
               </div>
@@ -187,9 +186,9 @@ const Footer = () => {
           {/* Shop */}
           <div>
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-8 h-[3px] bg-[#d4864a]"></div>
+              <div className="w-8 h-[3px] bg-[#ffa437]"></div>
               <h4
-                className="text-[#d4864a] font-bold uppercase tracking-[0.3em] text-xs"
+                className="text-[#ffa437] font-bold uppercase tracking-[0.3em] text-xs"
                 style={{ fontFamily: "'Courier Prime', monospace" }}
               >
                 Shop
@@ -198,12 +197,12 @@ const Footer = () => {
             <ul className="space-y-4">
               <li>
                 <Link
-                  to="/product"
-                  className="group flex items-start gap-3 text-sm text-[#e8dcc8]/70 hover:text-[#e8dcc8] transition-colors"
+                  to="/#collection"
+                  className="group flex items-start gap-3 text-sm text-[#fff6ed]/70 hover:text-[#ffa437] transition-colors"
                   style={{ fontFamily: "'Merriweather', Georgia, serif" }}
                 >
                   <span
-                    className="text-[#d4864a] font-bold"
+                    className="text-[#ffa437] font-bold"
                     style={{ fontFamily: "'Courier Prime', monospace" }}
                   >
                     →
@@ -213,12 +212,12 @@ const Footer = () => {
               </li>
               <li>
                 <Link
-                  to="/product"
-                  className="group flex items-start gap-3 text-sm text-[#e8dcc8]/70 hover:text-[#e8dcc8] transition-colors"
+                  to="/#collection"
+                  className="group flex items-start gap-3 text-sm text-[#fff6ed]/70 hover:text-[#ffa437] transition-colors"
                   style={{ fontFamily: "'Merriweather', Georgia, serif" }}
                 >
                   <span
-                    className="text-[#d4864a] font-bold"
+                    className="text-[#ffa437] font-bold"
                     style={{ fontFamily: "'Courier Prime', monospace" }}
                   >
                     →
@@ -228,12 +227,12 @@ const Footer = () => {
               </li>
               <li>
                 <Link
-                  to="/product"
-                  className="group flex items-start gap-3 text-sm text-[#e8dcc8]/70 hover:text-[#e8dcc8] transition-colors"
+                  to="/#collection"
+                  className="group flex items-start gap-3 text-sm text-[#fff6ed]/70 hover:text-[#ffa437] transition-colors"
                   style={{ fontFamily: "'Merriweather', Georgia, serif" }}
                 >
                   <span
-                    className="text-[#d4864a] font-bold"
+                    className="text-[#ffa437] font-bold"
                     style={{ fontFamily: "'Courier Prime', monospace" }}
                   >
                     →
@@ -241,7 +240,7 @@ const Footer = () => {
                   <span className="flex items-center gap-2">
                     Flash Sale
                     <span
-                      className="bg-[#d4864a] text-[#1a1a1a] text-[9px] px-2 py-0.5 rounded-none font-black uppercase"
+                      className="bg-[#ffa437] text-[#1e1e1e] text-[9px] px-2 py-0.5 rounded-none font-black uppercase"
                       style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                     >
                       Hot
@@ -255,9 +254,9 @@ const Footer = () => {
           {/* Support */}
           <div>
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-8 h-[3px] bg-[#d4864a]"></div>
+              <div className="w-8 h-[3px] bg-[#ffa437]"></div>
               <h4
-                className="text-[#d4864a] font-bold uppercase tracking-[0.3em] text-xs"
+                className="text-[#ffa437] font-bold uppercase tracking-[0.3em] text-xs"
                 style={{ fontFamily: "'Courier Prime', monospace" }}
               >
                 Support
@@ -269,11 +268,11 @@ const Footer = () => {
                   <li key={item}>
                     <a
                       href="#"
-                      className="flex items-start gap-3 text-sm text-[#e8dcc8]/70 hover:text-[#e8dcc8] transition-colors"
+                      className="flex items-start gap-3 text-sm text-[#fff6ed]/70 hover:text-[#ffa437] transition-colors"
                       style={{ fontFamily: "'Merriweather', Georgia, serif" }}
                     >
                       <span
-                        className="text-[#d4864a] font-bold"
+                        className="text-[#ffa437] font-bold"
                         style={{ fontFamily: "'Courier Prime', monospace" }}
                       >
                         →
@@ -289,9 +288,9 @@ const Footer = () => {
           {/* Company */}
           <div>
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-8 h-[3px] bg-[#d4864a]"></div>
+              <div className="w-8 h-[3px] bg-[#ffa437]"></div>
               <h4
-                className="text-[#d4864a] font-bold uppercase tracking-[0.3em] text-xs"
+                className="text-[#ffa437] font-bold uppercase tracking-[0.3em] text-xs"
                 style={{ fontFamily: "'Courier Prime', monospace" }}
               >
                 Company
@@ -300,12 +299,12 @@ const Footer = () => {
             <ul className="space-y-4">
               <li>
                 <Link
-                  to="/about"
-                  className="flex items-start gap-3 text-sm text-[#e8dcc8]/70 hover:text-[#e8dcc8] transition-colors"
+                  to="/#about"
+                  className="flex items-start gap-3 text-sm text-[#fff6ed]/70 hover:text-[#ffa437] transition-colors"
                   style={{ fontFamily: "'Merriweather', Georgia, serif" }}
                 >
                   <span
-                    className="text-[#d4864a] font-bold"
+                    className="text-[#ffa437] font-bold"
                     style={{ fontFamily: "'Courier Prime', monospace" }}
                   >
                     →
@@ -317,11 +316,11 @@ const Footer = () => {
                 <li key={item}>
                   <a
                     href="#"
-                    className="flex items-start gap-3 text-sm text-[#e8dcc8]/70 hover:text-[#e8dcc8] transition-colors"
+                    className="flex items-start gap-3 text-sm text-[#fff6ed]/70 hover:text-[#ffa437] transition-colors"
                     style={{ fontFamily: "'Merriweather', Georgia, serif" }}
                   >
                     <span
-                      className="text-[#d4864a] font-bold"
+                      className="text-[#ffa437] font-bold"
                       style={{ fontFamily: "'Courier Prime', monospace" }}
                     >
                       →
@@ -336,9 +335,9 @@ const Footer = () => {
           {/* Contact */}
           <div>
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-8 h-[3px] bg-[#d4864a]"></div>
+              <div className="w-8 h-[3px] bg-[#ffa437]"></div>
               <h4
-                className="text-[#d4864a] font-bold uppercase tracking-[0.3em] text-xs"
+                className="text-[#ffa437] font-bold uppercase tracking-[0.3em] text-xs"
                 style={{ fontFamily: "'Courier Prime', monospace" }}
               >
                 Contact
@@ -347,7 +346,7 @@ const Footer = () => {
             <div className="space-y-5">
               <div className="flex items-start gap-3 group">
                 <svg
-                  className="w-5 h-5 text-[#d4864a] shrink-0 mt-0.5"
+                  className="w-5 h-5 text-[#ffa437] shrink-0 mt-0.5"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -365,7 +364,7 @@ const Footer = () => {
                   />
                 </svg>
                 <p
-                  className="text-sm leading-relaxed text-[#e8dcc8]/70 group-hover:text-[#e8dcc8] transition-colors"
+                  className="text-sm leading-relaxed text-[#fff6ed]/70 group-hover:text-[#ffa437] transition-colors"
                   style={{ fontFamily: "'Merriweather', Georgia, serif" }}
                 >
                   Jl. Soekarno Hatta,
@@ -375,7 +374,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center gap-3 group">
                 <svg
-                  className="w-5 h-5 text-[#d4864a] shrink-0"
+                  className="w-5 h-5 text-[#ffa437] shrink-0"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -389,7 +388,7 @@ const Footer = () => {
                 </svg>
                 <a
                   href="mailto:hello@khassneakers.id"
-                  className="text-sm text-[#e8dcc8]/70 group-hover:text-[#e8dcc8] transition-colors font-bold"
+                  className="text-sm text-[#fff6ed]/70 group-hover:text-[#ffa437] transition-colors font-bold"
                   style={{ fontFamily: "'Courier Prime', monospace" }}
                 >
                   hello@khassneakers.id
@@ -403,7 +402,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center pt-8 gap-6 relative">
           {/* Rough divider line */}
           <div
-            className="absolute top-0 left-0 right-0 h-[2px] bg-[#d4864a]/20"
+            className="absolute top-0 left-0 right-0 h-[2px] bg-[#ffa437]/20"
             style={{
               clipPath:
                 "polygon(0 50%, 5% 20%, 10% 70%, 15% 40%, 20% 60%, 30% 30%, 40% 70%, 50% 40%, 60% 60%, 70% 30%, 80% 60%, 90% 40%, 95% 70%, 100% 50%)",
@@ -411,26 +410,26 @@ const Footer = () => {
           />
 
           <p
-            className="text-xs uppercase tracking-[0.2em] text-[#e8dcc8]/50 font-bold"
+            className="text-xs uppercase tracking-[0.2em] text-[#fff6ed]/50 font-bold"
             style={{ fontFamily: "'Courier Prime', monospace" }}
           >
             © {new Date().getFullYear()} Khas Studio. All rights reserved.
           </p>
 
           <div
-            className="flex gap-6 text-xs font-bold text-[#e8dcc8]/50"
+            className="flex gap-6 text-xs font-bold text-[#fff6ed]/50"
             style={{ fontFamily: "'Courier Prime', monospace" }}
           >
             <a
               href="#"
-              className="hover:text-[#d4864a] transition-colors uppercase tracking-wider"
+              className="hover:text-[#ffa437] transition-colors uppercase tracking-wider"
             >
               Privacy
             </a>
-            <span className="text-[#d4864a]">•</span>
+            <span className="text-[#ffa437]">•</span>
             <a
               href="#"
-              className="hover:text-[#d4864a] transition-colors uppercase tracking-wider"
+              className="hover:text-[#ffa437] transition-colors uppercase tracking-wider"
             >
               Terms
             </a>
@@ -440,7 +439,7 @@ const Footer = () => {
           <div className="flex gap-3">
             <a
               href="#"
-              className="w-10 h-10 bg-[#1a1a1a] border-[2px] border-[#d4864a]/30 rounded-none flex items-center justify-center text-[#d4864a] hover:bg-[#d4864a] hover:text-[#1a1a1a] hover:border-[#d4864a] transition-all duration-300 shadow-[2px_2px_0px_0px_rgba(212,134,74,0.3)] hover:shadow-[3px_3px_0px_0px_rgba(212,134,74,0.5)] hover:-translate-y-0.5 group"
+              className="w-10 h-10 bg-[#1e1e1e] border-[2px] border-[#ffa437]/50 rounded-none flex items-center justify-center text-[#ffa437] hover:bg-[#ffa437] hover:text-[#1e1e1e] hover:border-[#ffa437] transition-all duration-300 shadow-[2px_2px_0px_0px_rgba(255,164,55,0.3)] hover:shadow-[3px_3px_0px_0px_rgba(255,164,55,0.5)] hover:-translate-y-0.5 group"
               aria-label="Instagram"
             >
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -449,7 +448,7 @@ const Footer = () => {
             </a>
             <a
               href="#"
-              className="w-10 h-10 bg-[#1a1a1a] border-[2px] border-[#d4864a]/30 rounded-none flex items-center justify-center text-[#d4864a] hover:bg-[#d4864a] hover:text-[#1a1a1a] hover:border-[#d4864a] transition-all duration-300 shadow-[2px_2px_0px_0px_rgba(212,134,74,0.3)] hover:shadow-[3px_3px_0px_0px_rgba(212,134,74,0.5)] hover:-translate-y-0.5 group"
+              className="w-10 h-10 bg-[#1e1e1e] border-[2px] border-[#ffa437]/50 rounded-none flex items-center justify-center text-[#ffa437] hover:bg-[#ffa437] hover:text-[#1e1e1e] hover:border-[#ffa437] transition-all duration-300 shadow-[2px_2px_0px_0px_rgba(255,164,55,0.3)] hover:shadow-[3px_3px_0px_0px_rgba(255,164,55,0.5)] hover:-translate-y-0.5 group"
               aria-label="Twitter"
             >
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
