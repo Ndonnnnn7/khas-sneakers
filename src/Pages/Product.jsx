@@ -12,7 +12,7 @@ export const productsData = [
     color: "#552583",
     accent: "#FDB927",
     tagline: "The Precision Era",
-    image: "public/img/kobe-4.svg",
+    image: "/img/kobe-4.svg",
   },
   {
     id: 2,
@@ -22,7 +22,7 @@ export const productsData = [
     color: "#FDB927",
     accent: "#552583",
     tagline: "Ring Season",
-    image: "public/img/kobe-5.svg",
+    image: "/img/kobe-5.svg",
   },
   {
     id: 3,
@@ -32,7 +32,7 @@ export const productsData = [
     color: "#8dc63f",
     accent: "#000000",
     tagline: "The Grinch Legacy",
-    image: "public/img/kobe-6.svg",
+    image: "/img/kobe-6.svg",
   },
   {
     id: 4,
@@ -42,7 +42,7 @@ export const productsData = [
     color: "#ff4500",
     accent: "#1e1e1e",
     tagline: "System Supreme",
-    image: "public/img/kobe-8.svg",
+    image: "/img/kobe-8.svg",
   },
   {
     id: 5,
@@ -52,7 +52,7 @@ export const productsData = [
     color: "#1e1e1e",
     accent: "#ffa437",
     tagline: "Elite Innovation",
-    image: "public/img/kobe-9.svg",
+    image: "/img/kobe-9.svg",
   },
 ];
 
